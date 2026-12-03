@@ -72,7 +72,8 @@ jobs:
           go-version-file: "go.mod"
           cache: true
       - run: go mod download
-      - run: go test -v -cover ./...
+      # Below the job timeout, so a hang prints goroutine stacks instead of being killed.
+      - run: go test -v -cover -timeout 5m ./...
 
   # Integration tests for the fork/process-watch primitives. Run on all three
   # major OSes since the process-signal path (SIGINT vs Terminate) is OS-specific.
