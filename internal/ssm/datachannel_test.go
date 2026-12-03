@@ -333,7 +333,9 @@ func (a *agentStream) Write(p []byte) (int, error) {
 	return len(p), nil
 }
 
-func (a *agentStream) Close() error { return nil }
+// smux's Session.Close waits for its read and send loops, so Close must
+// unblock both.
+func (a *agentStream) Close() error { return a.s.conn.Close() }
 
 // serve runs the agent's smux server, handling every stream.
 func (s *agentSession) serve(t *testing.T, handle func(*smux.Stream)) {
