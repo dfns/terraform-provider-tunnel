@@ -10,6 +10,7 @@ github.com/Azure/azure-sdk-for-go/sdk/internal v1.13.1 h1:D3Chc0aD3Zt02HadY39DDU
 github.com/Azure/azure-sdk-for-go/sdk/internal v1.13.1/go.mod h1:KdNL9443fKYrbk8RZHB9IqLVmozepIL/Kmd8eTVz2J4=
 github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/network/armnetwork/v12 v12.2.0 h1:3usEfQIPTuVbYde8pKA1w/+JgW1dD6pMDlzjyYWYcnU=
 github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/network/armnetwork/v12 v12.2.0/go.mod h1:N3YidMpcwUxk0z0SgLXgLcCIrjEzkQkz7vV7WhtEOhE=
+github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/network/armnetwork/v13 v13.0.0/go.mod h1:aZ0RL9GDPTI1CYx/sxlLnNQ9n5c0eX/MI3dfDreCzUc=
 github.com/AzureAD/microsoft-authentication-extensions-for-go/cache v0.1.1 h1:WJTmL004Abzc5wDB5VtZG2PJk5ndYDgVacGqfirKxjM=
 github.com/AzureAD/microsoft-authentication-extensions-for-go/cache v0.1.1/go.mod h1:tCcJZ0uHAmvjsVYzEFivsRTN00oz5BEsRgQHu5JZ9WE=
 github.com/AzureAD/microsoft-authentication-library-for-go v1.10.1 h1:0O6j18nQDoIff6/mtosT5LNU2WehEwp+LqfX6699oqY=
